@@ -1,3 +1,20 @@
+# Python environment & cache
+__pycache__/
+*.py[cod]
 .venv/
 env/
 venv/
+
+# Environment secrets
+.env
+
+# Local data uploads & FAISS storage
+data/uploads/*
+!data/uploads/.gitkeep
+data/faiss_index/*
+!data/faiss_index/.gitkeep
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
